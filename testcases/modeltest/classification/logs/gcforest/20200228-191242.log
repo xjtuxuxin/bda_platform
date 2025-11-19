@@ -1,0 +1,104 @@
+[ 2020-02-28 19:12:47,524][cascade_classifier.fit_transform] X_groups_train.shape=[(12096, 54)],y_train.shape=(12096,),X_groups_test.shape=no_test,y_test.shape=no_test
+[ 2020-02-28 19:12:47,528][cascade_classifier.fit_transform] group_dims=[54]
+[ 2020-02-28 19:12:47,528][cascade_classifier.fit_transform] group_starts=[0]
+[ 2020-02-28 19:12:47,529][cascade_classifier.fit_transform] group_ends=[54]
+[ 2020-02-28 19:12:47,529][cascade_classifier.fit_transform] X_train.shape=(12096, 54),X_test.shape=(0, 54)
+[ 2020-02-28 19:12:47,532][cascade_classifier.fit_transform] [layer=0] look_indexs=[0], X_cur_train.shape=(12096, 54), X_cur_test.shape=(0, 54)
+[ 2020-02-28 19:12:49,715][kfold_wrapper.log_eval_metrics] Accuracy(layer_0 - estimator_0 - 5_folds.train_0.predict)=72.46%
+[ 2020-02-28 19:12:50,436][kfold_wrapper.log_eval_metrics] Accuracy(layer_0 - estimator_0 - 5_folds.train_1.predict)=74.76%
+[ 2020-02-28 19:12:51,103][kfold_wrapper.log_eval_metrics] Accuracy(layer_0 - estimator_0 - 5_folds.train_2.predict)=73.15%
+[ 2020-02-28 19:12:51,863][kfold_wrapper.log_eval_metrics] Accuracy(layer_0 - estimator_0 - 5_folds.train_3.predict)=72.82%
+[ 2020-02-28 19:12:52,587][kfold_wrapper.log_eval_metrics] Accuracy(layer_0 - estimator_0 - 5_folds.train_4.predict)=72.88%
+[ 2020-02-28 19:12:52,589][kfold_wrapper.log_eval_metrics] Accuracy(layer_0 - estimator_0 - 5_folds.train_cv.predict)=73.21%
+[ 2020-02-28 19:12:52,859][kfold_wrapper.log_eval_metrics] Accuracy(layer_0 - estimator_1 - 5_folds.train_0.predict)=82.12%
+[ 2020-02-28 19:12:53,091][kfold_wrapper.log_eval_metrics] Accuracy(layer_0 - estimator_1 - 5_folds.train_1.predict)=82.03%
+[ 2020-02-28 19:12:53,312][kfold_wrapper.log_eval_metrics] Accuracy(layer_0 - estimator_1 - 5_folds.train_2.predict)=82.69%
+[ 2020-02-28 19:12:53,564][kfold_wrapper.log_eval_metrics] Accuracy(layer_0 - estimator_1 - 5_folds.train_3.predict)=83.41%
+[ 2020-02-28 19:12:53,784][kfold_wrapper.log_eval_metrics] Accuracy(layer_0 - estimator_1 - 5_folds.train_4.predict)=82.28%
+[ 2020-02-28 19:12:53,785][kfold_wrapper.log_eval_metrics] Accuracy(layer_0 - estimator_1 - 5_folds.train_cv.predict)=82.51%
+[ 2020-02-28 19:12:53,786][cascade_classifier.calc_accuracy] Accuracy(layer_0 - train.classifier_average)=82.44%
+[ 2020-02-28 19:12:53,791][cascade_classifier.fit_transform] [layer=1] look_indexs=[0], X_cur_train.shape=(12096, 68), X_cur_test.shape=(0, 68)
+[ 2020-02-28 19:12:54,636][kfold_wrapper.log_eval_metrics] Accuracy(layer_1 - estimator_0 - 5_folds.train_0.predict)=84.31%
+[ 2020-02-28 19:12:55,515][kfold_wrapper.log_eval_metrics] Accuracy(layer_1 - estimator_0 - 5_folds.train_1.predict)=83.68%
+[ 2020-02-28 19:12:56,402][kfold_wrapper.log_eval_metrics] Accuracy(layer_1 - estimator_0 - 5_folds.train_2.predict)=82.61%
+[ 2020-02-28 19:12:57,283][kfold_wrapper.log_eval_metrics] Accuracy(layer_1 - estimator_0 - 5_folds.train_3.predict)=83.24%
+[ 2020-02-28 19:12:58,209][kfold_wrapper.log_eval_metrics] Accuracy(layer_1 - estimator_0 - 5_folds.train_4.predict)=80.91%
+[ 2020-02-28 19:12:58,211][kfold_wrapper.log_eval_metrics] Accuracy(layer_1 - estimator_0 - 5_folds.train_cv.predict)=82.95%
+[ 2020-02-28 19:12:58,480][kfold_wrapper.log_eval_metrics] Accuracy(layer_1 - estimator_1 - 5_folds.train_0.predict)=82.49%
+[ 2020-02-28 19:12:58,728][kfold_wrapper.log_eval_metrics] Accuracy(layer_1 - estimator_1 - 5_folds.train_1.predict)=83.60%
+[ 2020-02-28 19:12:58,949][kfold_wrapper.log_eval_metrics] Accuracy(layer_1 - estimator_1 - 5_folds.train_2.predict)=81.58%
+[ 2020-02-28 19:12:59,207][kfold_wrapper.log_eval_metrics] Accuracy(layer_1 - estimator_1 - 5_folds.train_3.predict)=81.09%
+[ 2020-02-28 19:12:59,427][kfold_wrapper.log_eval_metrics] Accuracy(layer_1 - estimator_1 - 5_folds.train_4.predict)=82.32%
+[ 2020-02-28 19:12:59,428][kfold_wrapper.log_eval_metrics] Accuracy(layer_1 - estimator_1 - 5_folds.train_cv.predict)=82.22%
+[ 2020-02-28 19:12:59,429][cascade_classifier.calc_accuracy] Accuracy(layer_1 - train.classifier_average)=82.99%
+[ 2020-02-28 19:12:59,433][cascade_classifier.fit_transform] [layer=2] look_indexs=[0], X_cur_train.shape=(12096, 68), X_cur_test.shape=(0, 68)
+[ 2020-02-28 19:13:00,312][kfold_wrapper.log_eval_metrics] Accuracy(layer_2 - estimator_0 - 5_folds.train_0.predict)=83.77%
+[ 2020-02-28 19:13:01,178][kfold_wrapper.log_eval_metrics] Accuracy(layer_2 - estimator_0 - 5_folds.train_1.predict)=83.02%
+[ 2020-02-28 19:13:02,116][kfold_wrapper.log_eval_metrics] Accuracy(layer_2 - estimator_0 - 5_folds.train_2.predict)=82.28%
+[ 2020-02-28 19:13:02,996][kfold_wrapper.log_eval_metrics] Accuracy(layer_2 - estimator_0 - 5_folds.train_3.predict)=82.71%
+[ 2020-02-28 19:13:03,949][kfold_wrapper.log_eval_metrics] Accuracy(layer_2 - estimator_0 - 5_folds.train_4.predict)=83.02%
+[ 2020-02-28 19:13:03,951][kfold_wrapper.log_eval_metrics] Accuracy(layer_2 - estimator_0 - 5_folds.train_cv.predict)=82.96%
+[ 2020-02-28 19:13:04,210][kfold_wrapper.log_eval_metrics] Accuracy(layer_2 - estimator_1 - 5_folds.train_0.predict)=82.08%
+[ 2020-02-28 19:13:04,447][kfold_wrapper.log_eval_metrics] Accuracy(layer_2 - estimator_1 - 5_folds.train_1.predict)=82.90%
+[ 2020-02-28 19:13:04,692][kfold_wrapper.log_eval_metrics] Accuracy(layer_2 - estimator_1 - 5_folds.train_2.predict)=81.91%
+[ 2020-02-28 19:13:04,931][kfold_wrapper.log_eval_metrics] Accuracy(layer_2 - estimator_1 - 5_folds.train_3.predict)=80.97%
+[ 2020-02-28 19:13:05,179][kfold_wrapper.log_eval_metrics] Accuracy(layer_2 - estimator_1 - 5_folds.train_4.predict)=81.24%
+[ 2020-02-28 19:13:05,181][kfold_wrapper.log_eval_metrics] Accuracy(layer_2 - estimator_1 - 5_folds.train_cv.predict)=81.82%
+[ 2020-02-28 19:13:05,185][cascade_classifier.calc_accuracy] Accuracy(layer_2 - train.classifier_average)=82.71%
+[ 2020-02-28 19:13:05,202][cascade_classifier.fit_transform] [layer=3] look_indexs=[0], X_cur_train.shape=(12096, 68), X_cur_test.shape=(0, 68)
+[ 2020-02-28 19:13:06,138][kfold_wrapper.log_eval_metrics] Accuracy(layer_3 - estimator_0 - 5_folds.train_0.predict)=81.50%
+[ 2020-02-28 19:13:07,016][kfold_wrapper.log_eval_metrics] Accuracy(layer_3 - estimator_0 - 5_folds.train_1.predict)=82.61%
+[ 2020-02-28 19:13:07,958][kfold_wrapper.log_eval_metrics] Accuracy(layer_3 - estimator_0 - 5_folds.train_2.predict)=83.02%
+[ 2020-02-28 19:13:08,850][kfold_wrapper.log_eval_metrics] Accuracy(layer_3 - estimator_0 - 5_folds.train_3.predict)=83.12%
+[ 2020-02-28 19:13:09,804][kfold_wrapper.log_eval_metrics] Accuracy(layer_3 - estimator_0 - 5_folds.train_4.predict)=83.77%
+[ 2020-02-28 19:13:09,807][kfold_wrapper.log_eval_metrics] Accuracy(layer_3 - estimator_0 - 5_folds.train_cv.predict)=82.80%
+[ 2020-02-28 19:13:10,067][kfold_wrapper.log_eval_metrics] Accuracy(layer_3 - estimator_1 - 5_folds.train_0.predict)=81.26%
+[ 2020-02-28 19:13:10,343][kfold_wrapper.log_eval_metrics] Accuracy(layer_3 - estimator_1 - 5_folds.train_1.predict)=82.82%
+[ 2020-02-28 19:13:10,623][kfold_wrapper.log_eval_metrics] Accuracy(layer_3 - estimator_1 - 5_folds.train_2.predict)=81.25%
+[ 2020-02-28 19:13:10,893][kfold_wrapper.log_eval_metrics] Accuracy(layer_3 - estimator_1 - 5_folds.train_3.predict)=82.79%
+[ 2020-02-28 19:13:11,165][kfold_wrapper.log_eval_metrics] Accuracy(layer_3 - estimator_1 - 5_folds.train_4.predict)=82.69%
+[ 2020-02-28 19:13:11,168][kfold_wrapper.log_eval_metrics] Accuracy(layer_3 - estimator_1 - 5_folds.train_cv.predict)=82.16%
+[ 2020-02-28 19:13:11,172][cascade_classifier.calc_accuracy] Accuracy(layer_3 - train.classifier_average)=82.99%
+[ 2020-02-28 19:13:11,189][cascade_classifier.fit_transform] [layer=4] look_indexs=[0], X_cur_train.shape=(12096, 68), X_cur_test.shape=(0, 68)
+[ 2020-02-28 19:13:12,118][kfold_wrapper.log_eval_metrics] Accuracy(layer_4 - estimator_0 - 5_folds.train_0.predict)=81.96%
+[ 2020-02-28 19:13:13,009][kfold_wrapper.log_eval_metrics] Accuracy(layer_4 - estimator_0 - 5_folds.train_1.predict)=82.65%
+[ 2020-02-28 19:13:13,945][kfold_wrapper.log_eval_metrics] Accuracy(layer_4 - estimator_0 - 5_folds.train_2.predict)=83.56%
+[ 2020-02-28 19:13:14,845][kfold_wrapper.log_eval_metrics] Accuracy(layer_4 - estimator_0 - 5_folds.train_3.predict)=83.29%
+[ 2020-02-28 19:13:15,784][kfold_wrapper.log_eval_metrics] Accuracy(layer_4 - estimator_0 - 5_folds.train_4.predict)=81.53%
+[ 2020-02-28 19:13:15,786][kfold_wrapper.log_eval_metrics] Accuracy(layer_4 - estimator_0 - 5_folds.train_cv.predict)=82.60%
+[ 2020-02-28 19:13:16,048][kfold_wrapper.log_eval_metrics] Accuracy(layer_4 - estimator_1 - 5_folds.train_0.predict)=81.92%
+[ 2020-02-28 19:13:16,312][kfold_wrapper.log_eval_metrics] Accuracy(layer_4 - estimator_1 - 5_folds.train_1.predict)=79.88%
+[ 2020-02-28 19:13:16,533][kfold_wrapper.log_eval_metrics] Accuracy(layer_4 - estimator_1 - 5_folds.train_2.predict)=80.79%
+[ 2020-02-28 19:13:16,755][kfold_wrapper.log_eval_metrics] Accuracy(layer_4 - estimator_1 - 5_folds.train_3.predict)=81.92%
+[ 2020-02-28 19:13:16,991][kfold_wrapper.log_eval_metrics] Accuracy(layer_4 - estimator_1 - 5_folds.train_4.predict)=80.00%
+[ 2020-02-28 19:13:16,993][kfold_wrapper.log_eval_metrics] Accuracy(layer_4 - estimator_1 - 5_folds.train_cv.predict)=80.90%
+[ 2020-02-28 19:13:16,996][cascade_classifier.calc_accuracy] Accuracy(layer_4 - train.classifier_average)=82.08%
+[ 2020-02-28 19:13:17,004][cascade_classifier.fit_transform] [layer=5] look_indexs=[0], X_cur_train.shape=(12096, 68), X_cur_test.shape=(0, 68)
+[ 2020-02-28 19:13:17,946][kfold_wrapper.log_eval_metrics] Accuracy(layer_5 - estimator_0 - 5_folds.train_0.predict)=81.96%
+[ 2020-02-28 19:13:18,837][kfold_wrapper.log_eval_metrics] Accuracy(layer_5 - estimator_0 - 5_folds.train_1.predict)=81.25%
+[ 2020-02-28 19:13:19,802][kfold_wrapper.log_eval_metrics] Accuracy(layer_5 - estimator_0 - 5_folds.train_2.predict)=83.48%
+[ 2020-02-28 19:13:20,805][kfold_wrapper.log_eval_metrics] Accuracy(layer_5 - estimator_0 - 5_folds.train_3.predict)=83.45%
+[ 2020-02-28 19:13:21,787][kfold_wrapper.log_eval_metrics] Accuracy(layer_5 - estimator_0 - 5_folds.train_4.predict)=82.03%
+[ 2020-02-28 19:13:21,789][kfold_wrapper.log_eval_metrics] Accuracy(layer_5 - estimator_0 - 5_folds.train_cv.predict)=82.43%
+[ 2020-02-28 19:13:22,047][kfold_wrapper.log_eval_metrics] Accuracy(layer_5 - estimator_1 - 5_folds.train_0.predict)=81.01%
+[ 2020-02-28 19:13:22,282][kfold_wrapper.log_eval_metrics] Accuracy(layer_5 - estimator_1 - 5_folds.train_1.predict)=80.71%
+[ 2020-02-28 19:13:22,559][kfold_wrapper.log_eval_metrics] Accuracy(layer_5 - estimator_1 - 5_folds.train_2.predict)=81.08%
+[ 2020-02-28 19:13:22,824][kfold_wrapper.log_eval_metrics] Accuracy(layer_5 - estimator_1 - 5_folds.train_3.predict)=80.72%
+[ 2020-02-28 19:13:23,098][kfold_wrapper.log_eval_metrics] Accuracy(layer_5 - estimator_1 - 5_folds.train_4.predict)=81.33%
+[ 2020-02-28 19:13:23,099][kfold_wrapper.log_eval_metrics] Accuracy(layer_5 - estimator_1 - 5_folds.train_cv.predict)=80.97%
+[ 2020-02-28 19:13:23,100][cascade_classifier.calc_accuracy] Accuracy(layer_5 - train.classifier_average)=82.06%
+[ 2020-02-28 19:13:23,105][cascade_classifier.fit_transform] [layer=6] look_indexs=[0], X_cur_train.shape=(12096, 68), X_cur_test.shape=(0, 68)
+[ 2020-02-28 19:13:24,012][kfold_wrapper.log_eval_metrics] Accuracy(layer_6 - estimator_0 - 5_folds.train_0.predict)=82.91%
+[ 2020-02-28 19:13:24,911][kfold_wrapper.log_eval_metrics] Accuracy(layer_6 - estimator_0 - 5_folds.train_1.predict)=82.32%
+[ 2020-02-28 19:13:25,883][kfold_wrapper.log_eval_metrics] Accuracy(layer_6 - estimator_0 - 5_folds.train_2.predict)=82.61%
+[ 2020-02-28 19:13:26,799][kfold_wrapper.log_eval_metrics] Accuracy(layer_6 - estimator_0 - 5_folds.train_3.predict)=82.29%
+[ 2020-02-28 19:13:27,784][kfold_wrapper.log_eval_metrics] Accuracy(layer_6 - estimator_0 - 5_folds.train_4.predict)=81.61%
+[ 2020-02-28 19:13:27,786][kfold_wrapper.log_eval_metrics] Accuracy(layer_6 - estimator_0 - 5_folds.train_cv.predict)=82.35%
+[ 2020-02-28 19:13:28,057][kfold_wrapper.log_eval_metrics] Accuracy(layer_6 - estimator_1 - 5_folds.train_0.predict)=79.89%
+[ 2020-02-28 19:13:28,335][kfold_wrapper.log_eval_metrics] Accuracy(layer_6 - estimator_1 - 5_folds.train_1.predict)=81.58%
+[ 2020-02-28 19:13:28,597][kfold_wrapper.log_eval_metrics] Accuracy(layer_6 - estimator_1 - 5_folds.train_2.predict)=81.08%
+[ 2020-02-28 19:13:28,847][kfold_wrapper.log_eval_metrics] Accuracy(layer_6 - estimator_1 - 5_folds.train_3.predict)=80.02%
+[ 2020-02-28 19:13:29,070][kfold_wrapper.log_eval_metrics] Accuracy(layer_6 - estimator_1 - 5_folds.train_4.predict)=82.36%
+[ 2020-02-28 19:13:29,071][kfold_wrapper.log_eval_metrics] Accuracy(layer_6 - estimator_1 - 5_folds.train_cv.predict)=80.99%
+[ 2020-02-28 19:13:29,072][cascade_classifier.calc_accuracy] Accuracy(layer_6 - train.classifier_average)=81.96%
+[ 2020-02-28 19:13:29,072][cascade_classifier.fit_transform] [Result][Optimal Level Detected] opt_layer_num=4, accuracy_train=82.99%, accuracy_test=0.00%

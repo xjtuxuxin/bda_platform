@@ -1,0 +1,6 @@
+[ 2020-02-27 23:32:16,988][cascade_classifier.fit_transform] X_groups_train.shape=[(36168, 16)],y_train.shape=(36168, 1),X_groups_test.shape=no_test,y_test.shape=no_test
+[ 2020-02-27 23:32:16,995][cascade_classifier.fit_transform] group_dims=[16]
+[ 2020-02-27 23:32:16,996][cascade_classifier.fit_transform] group_starts=[0]
+[ 2020-02-27 23:32:16,997][cascade_classifier.fit_transform] group_ends=[16]
+[ 2020-02-27 23:32:16,997][cascade_classifier.fit_transform] X_train.shape=(36168, 16),X_test.shape=(0, 16)
+[ 2020-02-27 23:32:17,004][cascade_classifier.fit_transform] [layer=0] look_indexs=[0], X_cur_train.shape=(36168, 16), X_cur_test.shape=(0, 16)
